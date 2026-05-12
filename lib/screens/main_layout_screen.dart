@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import '../constants/app_colors.dart';
 import 'dashboard_screen.dart';
+import 'product_list_screen.dart';
+import 'reports_screen.dart';
+import 'profile_screen.dart';
 
 class MainLayoutScreen extends StatefulWidget {
   const MainLayoutScreen({super.key});
@@ -15,10 +18,10 @@ class _MainLayoutScreenState extends State<MainLayoutScreen> {
 
   // List of screens for each tab
   final List<Widget> _screens = [
-    const DashboardScreen(), // Index 0: Our actual Dashboard
-    const Center(child: Text("Products Screen (Coming Soon)", style: TextStyle(fontSize: 18))), // Index 1
-    const Center(child: Text("Reports Screen (Coming Soon)", style: TextStyle(fontSize: 18))), // Index 2
-    const Center(child: Text("Profile Screen (Coming Soon)", style: TextStyle(fontSize: 18))), // Index 3
+    const DashboardScreen(),
+    const ProductListScreen(),
+    const ReportsScreen(),
+    const ProfileScreen()
   ];
 
   @override
